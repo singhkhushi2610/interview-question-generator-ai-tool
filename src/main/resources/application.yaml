@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: interview-question-generator
+
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: llama3.2:3b
+server:
+  port: 1212
+
+logging:
+  level:
+    org.springframework.ai:
+      chat.client: DEBUG
+
+
